@@ -35,9 +35,9 @@ sed \
   -e 's|@BIND_ADDRESS@|<IP-NODO_X>|g' \             # Ip del dispositivo actual
   -e 's|@TCP_PORT@|27400|g' \                       # Puerto del nodo, si es en una maquina local no se pueden repetir puertos
   -e 's|@HEARTBEAT_PORT@|27401|g' \
-  -e 's|@BOOTSTRAP_NODES@|IP:Puerto|g' \            # Nodo semilla para incorporarse al sistema (dejar || vacio si se va a crear el semilla)
-  -e 's|@NODE_ADDRESSES@||g' \                      # Mas nodos (se puede omitir)
-  config/remote-node.conf.template > /tmp/A.conf    # Ruta donde se guarda la configuracion
+  -e 's|@BOOTSTRAP_NODES@|IP:Puerto|g' \                # Nodo semilla para incorporarse al sistema (dejar || vacio si se va a crear el semilla)
+  -e 's|@NODE_ADDRESSES@||g' \                          # Mas nodos (se puede omitir)
+  config/remote-node.conf.template > /tmp/NODO_X.conf   # Ruta donde se guarda la configuracion
 
 ```
 
